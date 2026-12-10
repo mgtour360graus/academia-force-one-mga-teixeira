@@ -1,0 +1,927 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour apprev="20986" appversion="7.1.8" start="node36" hassounds="0">
+  <panorama id="node36">
+    <input leveltileurl="tiles/node36/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3535" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3535" overlap="1">
+      <level preload="0" predecode="0" width="3535" height="3535"/>
+      <level preload="0" predecode="0" width="1767" height="1767"/>
+      <level preload="0" predecode="0" width="883" height="883"/>
+      <level preload="1" predecode="1" width="441" height="441"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="11.4544">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43016450" copyright="" info="" description="" heading="11.4544" nodeid="node36" longitude="-51.95317931"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="7.28635" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="-1.02316" url="{node1}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node1">
+    <input leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3324" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3324" overlap="1">
+      <level preload="0" predecode="0" width="3324" height="3324"/>
+      <level preload="0" predecode="0" width="1662" height="1662"/>
+      <level preload="0" predecode="0" width="831" height="831"/>
+      <level preload="1" predecode="1" width="415" height="415"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-98.3849">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43010052" copyright="" info="" description="" heading="-98.3849" nodeid="node1" longitude="-51.95316388"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="7.28635" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="69.1376" url="{node36}" target="$fwd"/>
+      <hotspot distance="4.38747" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="-109.174" url="{node2}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node2">
+    <input leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3323" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3323" overlap="1">
+      <level preload="0" predecode="0" width="3323" height="3323"/>
+      <level preload="0" predecode="0" width="1661" height="1661"/>
+      <level preload="0" predecode="0" width="830" height="830"/>
+      <level preload="1" predecode="1" width="415" height="415"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-78.7994">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43006176" copyright="" info="" description="" heading="-78.7994" nodeid="node2" longitude="-51.95315583"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="4.38747" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="90.4115" url="{node1}" target="$fwd"/>
+      <hotspot distance="6.52192" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="-183.991" url="{node3}" target="$fwd"/>
+      <hotspot distance="11.9735" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point03" pan="-3.87114" url="{node30}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node3">
+    <input leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3327" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3327" overlap="1">
+      <level preload="0" predecode="0" width="3327" height="3327"/>
+      <level preload="0" predecode="0" width="1663" height="1663"/>
+      <level preload="0" predecode="0" width="831" height="831"/>
+      <level preload="1" predecode="1" width="415" height="415"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-77.1553">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43007713" copyright="" info="" description="" heading="-77.1553" nodeid="node3" longitude="-51.95309414"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="6.52192" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="-2.34698" url="{node2}" target="$fwd"/>
+      <hotspot distance="5.47637" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="-180.157" url="{node4}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node4">
+    <input leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3324" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3324" overlap="1">
+      <level preload="0" predecode="0" width="3324" height="3324"/>
+      <level preload="0" predecode="0" width="1662" height="1662"/>
+      <level preload="0" predecode="0" width="831" height="831"/>
+      <level preload="1" predecode="1" width="415" height="415"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-80.1909">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43008821" copyright="" info="" description="" heading="-80.1909" nodeid="node4" longitude="-51.95304184"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="5.47637" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="-3.19222" url="{node3}" target="$fwd"/>
+      <hotspot distance="7.44456" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="-187.294" url="{node5}" target="$fwd"/>
+      <hotspot distance="3.74583" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point03" pan="83.37" url="{node8}" target="$fwd"/>
+      <hotspot distance="3.084" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point04" pan="-97.6321" url="{node32}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node5">
+    <input leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3332" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3332" overlap="1">
+      <level preload="0" predecode="0" width="3332" height="3332"/>
+      <level preload="0" predecode="0" width="1666" height="1666"/>
+      <level preload="0" predecode="0" width="833" height="833"/>
+      <level preload="1" predecode="1" width="416" height="416"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-76.5888">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43010790" copyright="" info="" description="" heading="-76.5888" nodeid="node5" longitude="-51.95297210"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="7.44456" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="-3.69223" url="{node4}" target="$fwd"/>
+      <hotspot distance="8.14722" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="-195.739" url="{node6}" target="$fwd"/>
+      <hotspot distance="3.22042" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point03" pan="91.1376" url="{node7}" target="$fwd"/>
+      <hotspot distance="4.5632" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point04" pan="-91.3689" url="{node9}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node6">
+    <input leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3341" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3341" overlap="1">
+      <level preload="0" predecode="0" width="3341" height="3341"/>
+      <level preload="0" predecode="0" width="1670" height="1670"/>
+      <level preload="0" predecode="0" width="835" height="835"/>
+      <level preload="1" predecode="1" width="417" height="417"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-117.822">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43014359" copyright="" info="" description="" heading="-117.822" nodeid="node6" longitude="-51.95290236"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="8.14722" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="-56.9724" url="{node5}" target="$fwd"/>
+      <hotspot distance="7.84309" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="-33.836" url="{node7}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node7">
+    <input leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3334" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3334" overlap="1">
+      <level preload="0" predecode="0" width="3334" height="3334"/>
+      <level preload="0" predecode="0" width="1667" height="1667"/>
+      <level preload="0" predecode="0" width="833" height="833"/>
+      <level preload="1" predecode="1" width="416" height="416"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-75.229">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43013620" copyright="" info="" description="" heading="-75.229" nodeid="node7" longitude="-51.95297881"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="7.84309" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="-171.243" url="{node6}" target="$fwd"/>
+      <hotspot distance="3.22042" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="-87.5026" url="{node5}" target="$fwd"/>
+      <hotspot distance="7.69101" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point03" pan="1.66828" url="{node8}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node8">
+    <input leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3330" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3330" overlap="1">
+      <level preload="0" predecode="0" width="3330" height="3330"/>
+      <level preload="0" predecode="0" width="1665" height="1665"/>
+      <level preload="0" predecode="0" width="832" height="832"/>
+      <level preload="1" predecode="1" width="416" height="416"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-76.5991">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43012052" copyright="" info="" description="" heading="-76.5991" nodeid="node8" longitude="-51.95305223"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="7.69101" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="-179.702" url="{node7}" target="$fwd"/>
+      <hotspot distance="3.74583" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="-93.0382" url="{node4}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node9">
+    <input leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3335" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3335" overlap="1">
+      <level preload="0" predecode="0" width="3335" height="3335"/>
+      <level preload="0" predecode="0" width="1667" height="1667"/>
+      <level preload="0" predecode="0" width="833" height="833"/>
+      <level preload="1" predecode="1" width="416" height="416"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-75.5704">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43006822" copyright="" info="" description="" heading="-75.5704" nodeid="node9" longitude="-51.95296069"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="4.5632" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="89.6495" url="{node5}" target="$fwd"/>
+      <hotspot distance="3.99115" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="-89.9425" url="{node10}" target="$fwd"/>
+      <hotspot distance="5.38204" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point03" pan="24.3036" url="{node26}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node10">
+    <input leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3337" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3337" overlap="1">
+      <level preload="0" predecode="0" width="3337" height="3337"/>
+      <level preload="0" predecode="0" width="1668" height="1668"/>
+      <level preload="0" predecode="0" width="834" height="834"/>
+      <level preload="1" predecode="1" width="417" height="417"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-80.6108">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43003345" copyright="" info="" description="" heading="-80.6108" nodeid="node10" longitude="-51.95295098"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="3.99115" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="85.0171" url="{node9}" target="$fwd"/>
+      <hotspot distance="5.38594" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="-92.7156" url="{node11}" target="$fwd"/>
+      <hotspot distance="3.20508" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point03" pan="-186.725" url="{node12}" target="$fwd"/>
+      <hotspot distance="5.54626" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point04" pan="11.8712" url="{node25}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node11">
+    <input leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3334" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3334" overlap="1">
+      <level preload="0" predecode="0" width="3334" height="3334"/>
+      <level preload="0" predecode="0" width="1667" height="1667"/>
+      <level preload="0" predecode="0" width="833" height="833"/>
+      <level preload="1" predecode="1" width="416" height="416"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-81.8493">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.42998609" copyright="" info="" description="" heading="-81.8493" nodeid="node11" longitude="-51.95293991"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="5.38594" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="86.0459" url="{node10}" target="$fwd"/>
+      <hotspot distance="5.52932" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="-4.00401" url="{node15}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node12">
+    <input leveltileurl="tiles/node12/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3339" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3339" overlap="1">
+      <level preload="0" predecode="0" width="3339" height="3339"/>
+      <level preload="0" predecode="0" width="1669" height="1669"/>
+      <level preload="0" predecode="0" width="834" height="834"/>
+      <level preload="1" predecode="1" width="417" height="417"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-76.582">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43004145" copyright="" info="" description="" heading="-76.582" nodeid="node12" longitude="-51.95292080"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="3.20508" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="-2.69583" url="{node10}" target="$fwd"/>
+      <hotspot distance="4.54154" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="91.6874" url="{node13}" target="$fwd"/>
+      <hotspot distance="4.23889" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point03" pan="-91.0642" url="{node14}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node13">
+    <input leveltileurl="tiles/node13/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3336" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3336" overlap="1">
+      <level preload="0" predecode="0" width="3336" height="3336"/>
+      <level preload="0" predecode="0" width="1668" height="1668"/>
+      <level preload="0" predecode="0" width="834" height="834"/>
+      <level preload="1" predecode="1" width="417" height="417"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-81.3616">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43008144" copyright="" info="" description="" heading="-81.3616" nodeid="node13" longitude="-51.95292985"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="4.54154" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="-93.0922" url="{node12}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node14">
+    <input leveltileurl="tiles/node14/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3337" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3337" overlap="1">
+      <level preload="0" predecode="0" width="3337" height="3337"/>
+      <level preload="0" predecode="0" width="1668" height="1668"/>
+      <level preload="0" predecode="0" width="834" height="834"/>
+      <level preload="1" predecode="1" width="417" height="417"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-78.9285">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43000454" copyright="" info="" description="" heading="-78.9285" nodeid="node14" longitude="-51.95291041"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="4.23889" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="86.5894" url="{node12}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node15">
+    <input leveltileurl="tiles/node15/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3329" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3329" overlap="1">
+      <level preload="0" predecode="0" width="3329" height="3329"/>
+      <level preload="0" predecode="0" width="1664" height="1664"/>
+      <level preload="0" predecode="0" width="832" height="832"/>
+      <level preload="1" predecode="1" width="416" height="416"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-75.6578">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.42997562" copyright="" info="" description="" heading="-75.6578" nodeid="node15" longitude="-51.95299289"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="5.52932" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="-177.813" url="{node11}" target="$fwd"/>
+      <hotspot distance="6.9024" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="0.577293" url="{node16}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node16">
+    <input leveltileurl="tiles/node16/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3330" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3330" overlap="1">
+      <level preload="0" predecode="0" width="3330" height="3330"/>
+      <level preload="0" predecode="0" width="1665" height="1665"/>
+      <level preload="0" predecode="0" width="832" height="832"/>
+      <level preload="1" predecode="1" width="416" height="416"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-76.889">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.42996085" copyright="" info="" description="" heading="-76.889" nodeid="node16" longitude="-51.95305860"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="6.9024" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="-180.654" url="{node15}" target="$fwd"/>
+      <hotspot distance="7.84866" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="-1.52905" url="{node17}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node17">
+    <input leveltileurl="tiles/node17/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3331" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3331" overlap="1">
+      <level preload="0" predecode="0" width="3331" height="3331"/>
+      <level preload="0" predecode="0" width="1665" height="1665"/>
+      <level preload="0" predecode="0" width="832" height="832"/>
+      <level preload="1" predecode="1" width="416" height="416"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-79.3148">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.42994301" copyright="" info="" description="" heading="-79.3148" nodeid="node17" longitude="-51.95313303"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="7.84866" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="-183.955" url="{node16}" target="$fwd"/>
+      <hotspot distance="11.5924" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="-0.890702" url="{node18}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node18">
+    <input leveltileurl="tiles/node18/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3535" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3535" overlap="1">
+      <level preload="0" predecode="0" width="3535" height="3535"/>
+      <level preload="0" predecode="0" width="1767" height="1767"/>
+      <level preload="0" predecode="0" width="883" height="883"/>
+      <level preload="1" predecode="1" width="441" height="441"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-80.5948">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.42992209" copyright="" info="" description="" heading="-80.5948" nodeid="node18" longitude="-51.95324434"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="11.5924" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="-182.171" url="{node17}" target="$fwd"/>
+      <hotspot distance="7.32543" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point03" pan="-249.286" url="{node22}" target="$fwd"/>
+      <hotspot distance="2.96084" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="-46.9226" url="{node20}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node19">
+    <input leveltileurl="tiles/node19/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3535" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3535" overlap="1">
+      <level preload="0" predecode="0" width="3535" height="3535"/>
+      <level preload="0" predecode="0" width="1767" height="1767"/>
+      <level preload="0" predecode="0" width="883" height="883"/>
+      <level preload="1" predecode="1" width="441" height="441"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-180.386">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43000355" copyright="" info="" description="" heading="-180.386" nodeid="node19" longitude="-51.95328825"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="3.88351" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="-330.268" url="{node30}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node20">
+    <input leveltileurl="tiles/node20/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3535" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3535" overlap="1">
+      <level preload="0" predecode="0" width="3535" height="3535"/>
+      <level preload="0" predecode="0" width="1767" height="1767"/>
+      <level preload="0" predecode="0" width="883" height="883"/>
+      <level preload="1" predecode="1" width="441" height="441"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.42989993" copyright="" info="" description="" heading="0" nodeid="node20" longitude="-51.95326043"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="2.96084" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="-146.328" url="{node18}" target="$fwd"/>
+      <hotspot distance="2.32296" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="80.7168" url="{node21}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node21">
+    <input leveltileurl="tiles/node21/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3535" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3535" overlap="1">
+      <level preload="0" predecode="0" width="3535" height="3535"/>
+      <level preload="0" predecode="0" width="1767" height="1767"/>
+      <level preload="0" predecode="0" width="883" height="883"/>
+      <level preload="1" predecode="1" width="441" height="441"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-135.439">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.42989656" copyright="" info="" description="" heading="-135.439" nodeid="node21" longitude="-51.95328290"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="2.32296" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="-234.722" url="{node20}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node22">
+    <input leveltileurl="tiles/node22/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3535" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3535" overlap="1">
+      <level preload="0" predecode="0" width="3535" height="3535"/>
+      <level preload="0" predecode="0" width="1767" height="1767"/>
+      <level preload="0" predecode="0" width="883" height="883"/>
+      <level preload="1" predecode="1" width="441" height="441"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-76.9476">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.42998669" copyright="" info="" description="" heading="-76.9476" nodeid="node22" longitude="-51.95323026"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="7.32543" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="-65.6385" url="{node18}" target="$fwd"/>
+      <hotspot distance="7.74782" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="-180.739" url="{node23}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node23">
+    <input leveltileurl="tiles/node23/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3535" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3535" overlap="1">
+      <level preload="0" predecode="0" width="3535" height="3535"/>
+      <level preload="0" predecode="0" width="1767" height="1767"/>
+      <level preload="0" predecode="0" width="883" height="883"/>
+      <level preload="1" predecode="1" width="441" height="441"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-77.4155">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43000330" copyright="" info="" description="" heading="-77.4155" nodeid="node23" longitude="-51.95315651"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="7.74782" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="-1.20661" url="{node22}" target="$fwd"/>
+      <hotspot distance="7.22148" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="-180" url="{node24}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node24">
+    <input leveltileurl="tiles/node24/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3535" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3535" overlap="1">
+      <level preload="0" predecode="0" width="3535" height="3535"/>
+      <level preload="0" predecode="0" width="1767" height="1767"/>
+      <level preload="0" predecode="0" width="883" height="883"/>
+      <level preload="1" predecode="1" width="441" height="441"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-77.3356">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43001745" copyright="" info="" description="" heading="-77.3356" nodeid="node24" longitude="-51.95308743"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="7.22148" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="0.079935" url="{node23}" target="$fwd"/>
+      <hotspot distance="8.6203" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="-180.883" url="{node25}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node25">
+    <input leveltileurl="tiles/node25/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3535" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3535" overlap="1">
+      <level preload="0" predecode="0" width="3535" height="3535"/>
+      <level preload="0" predecode="0" width="1767" height="1767"/>
+      <level preload="0" predecode="0" width="883" height="883"/>
+      <level preload="1" predecode="1" width="441" height="441"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-79.2154">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43003561" copyright="" info="" description="" heading="-79.2154" nodeid="node25" longitude="-51.95300529"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="8.6203" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="-2.76276" url="{node24}" target="$fwd"/>
+      <hotspot distance="5.54626" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="-166.733" url="{node10}" target="$fwd"/>
+      <hotspot distance="4.61071" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point03" pan="91.3986" url="{node26}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node26">
+    <input leveltileurl="tiles/node26/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3535" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3535" overlap="1">
+      <level preload="0" predecode="0" width="3535" height="3535"/>
+      <level preload="0" predecode="0" width="1767" height="1767"/>
+      <level preload="0" predecode="0" width="883" height="883"/>
+      <level preload="1" predecode="1" width="441" height="441"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-89.3607">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43007652" copyright="" info="" description="" heading="-89.3607" nodeid="node26" longitude="-51.95301266"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="4.61071" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="-98.7467" url="{node25}" target="$fwd"/>
+      <hotspot distance="5.38204" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="-169.487" url="{node9}" target="$fwd"/>
+      <hotspot distance="4.8549" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point03" pan="-14.4689" url="{node27}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node27">
+    <input leveltileurl="tiles/node27/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3535" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3535" overlap="1">
+      <level preload="0" predecode="0" width="3535" height="3535"/>
+      <level preload="0" predecode="0" width="1767" height="1767"/>
+      <level preload="0" predecode="0" width="883" height="883"/>
+      <level preload="1" predecode="1" width="441" height="441"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-78.2066">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43006514" copyright="" info="" description="" heading="-78.2066" nodeid="node27" longitude="-51.95305860"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="4.8549" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="-183.315" url="{node26}" target="$fwd"/>
+      <hotspot distance="11.062" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="-3.44637" url="{node28}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node28">
+    <input leveltileurl="tiles/node28/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3535" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3535" overlap="1">
+      <level preload="0" predecode="0" width="3535" height="3535"/>
+      <level preload="0" predecode="0" width="1767" height="1767"/>
+      <level preload="0" predecode="0" width="883" height="883"/>
+      <level preload="1" predecode="1" width="441" height="441"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-75.5789">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43003899" copyright="" info="" description="" heading="-75.5789" nodeid="node28" longitude="-51.95316321"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="11.062" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="-180.819" url="{node27}" target="$fwd"/>
+      <hotspot distance="8.86003" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="0.121793" url="{node29}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node29">
+    <input leveltileurl="tiles/node29/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3535" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3535" overlap="1">
+      <level preload="0" predecode="0" width="3535" height="3535"/>
+      <level preload="0" predecode="0" width="1767" height="1767"/>
+      <level preload="0" predecode="0" width="883" height="883"/>
+      <level preload="1" predecode="1" width="441" height="441"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-76.192">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43001931" copyright="" info="" description="" heading="-76.192" nodeid="node29" longitude="-51.95324736"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="8.86003" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="-180.491" url="{node28}" target="$fwd"/>
+      <hotspot distance="2.74301" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="49.6652" url="{node30}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node30">
+    <input leveltileurl="tiles/node30/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3535" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3535" overlap="1">
+      <level preload="0" predecode="0" width="3535" height="3535"/>
+      <level preload="0" predecode="0" width="1767" height="1767"/>
+      <level preload="0" predecode="0" width="883" height="883"/>
+      <level preload="1" predecode="1" width="441" height="441"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-77.9824">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="Editadas" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43003376" copyright="" info="" description="" heading="-77.9824" nodeid="node30" longitude="-51.95326915"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="11.9735" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="-183.054" url="{node2}" target="$fwd"/>
+      <hotspot distance="2.74301" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="-132.125" url="{node29}" target="$fwd"/>
+      <hotspot distance="3.88351" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point03" pan="-47.8639" url="{node19}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node32">
+    <input leveltileurl="tiles/node32/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3535" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3535" overlap="1">
+      <level preload="0" predecode="0" width="3535" height="3535"/>
+      <level preload="0" predecode="0" width="1767" height="1767"/>
+      <level preload="0" predecode="0" width="883" height="883"/>
+      <level preload="1" predecode="1" width="441" height="441"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-75.0821">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="2" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43006175" copyright="" info="" description="" heading="-75.0821" nodeid="node32" longitude="-51.95303278"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="3.084" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="87.4767" url="{node4}" target="$fwd"/>
+      <hotspot distance="8.4549" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="-179.802" url="{node33}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node33">
+    <input leveltileurl="tiles/node33/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3535" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3535" overlap="1">
+      <level preload="0" predecode="0" width="3535" height="3535"/>
+      <level preload="0" predecode="0" width="1767" height="1767"/>
+      <level preload="0" predecode="0" width="883" height="883"/>
+      <level preload="1" predecode="1" width="441" height="441"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-77.5288">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="2" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43008107" copyright="" info="" description="" heading="-77.5288" nodeid="node33" longitude="-51.95295263"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="8.4549" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="-2.24832" url="{node32}" target="$fwd"/>
+      <hotspot distance="5.58308" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point02" pan="-180.711" url="{node34}" target="$fwd"/>
+      <hotspot distance="3.49048" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point03" pan="91.7234" url="{node35}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node34">
+    <input leveltileurl="tiles/node34/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3535" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3535" overlap="1">
+      <level preload="0" predecode="0" width="3535" height="3535"/>
+      <level preload="0" predecode="0" width="1767" height="1767"/>
+      <level preload="0" predecode="0" width="883" height="883"/>
+      <level preload="1" predecode="1" width="441" height="441"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="85.7612">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="2" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43009252" copyright="" info="" description="" heading="85.7612" nodeid="node34" longitude="-51.95289935"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="5.58308" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="162.579" url="{node33}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node35">
+    <input leveltileurl="tiles/node35/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" levelbias="0.400" width="3535" leveltilesize="510" levelbiashidpi="1.000" levelingroll="0" height="3535" overlap="1">
+      <level preload="0" predecode="0" width="3535" height="3535"/>
+      <level preload="0" predecode="0" width="1767" height="1767"/>
+      <level preload="0" predecode="0" width="883" height="883"/>
+      <level preload="1" predecode="1" width="441" height="441"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="125.752">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovstereographic="330" pan="360" scaletofit="1" fovfisheye="360"/>
+    </view>
+    <userdata comment="" tags="2" title="Force One Academia - Maringá&#xa;" datetime="" customnodeid="" author="" source="" latitude="-23.43011191" copyright="" info="" description="" heading="125.752" nodeid="node35" longitude="-51.95295901"/>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label enabled="1" textcolor="0x000000" width="180" bordercolor="0x000000" backgroundalpha="1" textalpha="1" borderalpha="1" wordwrap="1" borderradius="1" backgroundcolor="0xffffff" height="20" background="1" border="1"/>
+      <polystyle borderalpha="1" mode="0" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot distance="3.49048" title="Force One Academia - Maringá&#xa;" skinid="ht_node" tilt="0" description="" id="Point01" pan="115.004" url="{node33}" target="$fwd"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" enabled="1" blendtime="1" zoomout="0" type="crossdissolve" zoomfov="40" delay="none" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" zoomoutpause="1" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control lockedwheel="0" contextfullscreen="1" speedwheel="1" rubberband="0" dblclickfullscreen="0" lockedmouse="0" invertwheel="0" lockedkeyboard="0" invertcontrol="1" hideabout="0" lockedkeyboardzoom="0" sensitivity="8" contextprojections="0" simulatemass="1" zoomcentercursor="1" contextvr="1"/>
+  </panorama>
+  <masternode>
+    <userdata copyright="" comment="" description="" tags="" title="" author=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+</tour>
